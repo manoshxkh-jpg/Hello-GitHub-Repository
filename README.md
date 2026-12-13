@@ -1,67 +1,117 @@
-# Hello-GitHub-Repository
 
 <div align="center">
 
-# EMAN FATIMA
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050B1F,35:123B85,70:246BCE,100:8AD8FF&text=EMAN%20FATIMA&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=CREATIVE%20DEVELOPER%20%7C%20DIGITAL%20EXPLORER&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
 
-### 3D • CREATIVE • FRONTEND DEVELOPER
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=20&duration=2800&pause=900&color=56CCF2&center=true&vCenter=true&width=650&lines=Building+Digital+Experiences;Exploring+the+World+of+3D+Web;Turning+Ideas+Into+Interactive+Designs" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:174EA6,100:56CCF2&height=180&section=header&text=Welcome%20to%20My%20Digital%20Space&fontSize=27&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+<br/>
 
-**Building digital experiences with creativity, code and imagination.**
+<img src="https://img.shields.io/badge/BS%20Computer%20Science-5th%20Semester-123B85?style=for-the-badge&labelColor=050B1F"/>
+<img src="https://img.shields.io/badge/Based%20in-Sahiwal-246BCE?style=for-the-badge&labelColor=050B1F"/>
 
 </div>
 
 ---
 
-## ✦ ABOUT ME
+<table>
+<tr>
+<td width="58%" valign="top">
 
-Hello! I'm **Eman Fatima**, a Computer Science student at the University of Sahiwal.
+## ◈ THE PERSON BEHIND THE PIXELS
 
-- 🎓 BS Computer Science — 5th Semester
-- 💻 Interested in Frontend Development
-- 🌐 Exploring modern web technologies
-- 🚀 Currently learning PHP
-- ✨ Interested in creative and 3D web experiences
+I'm **Eman Fatima**, a Computer Science student passionate about building beautiful, interactive and meaningful digital experiences.
 
-## ✦ TECH STACK
+I enjoy combining technology with creativity to explore new ways of designing for the web.
 
-| Technology | Focus |
-|---|---|
-| HTML5 | Web Structure |
-| CSS3 | Styling & Animations |
-| JavaScript | Interactivity |
-| PHP | Currently Learning |
-| Responsive Design | Multi-device Layouts |
+- 🎓 University of Sahiwal
+- 💻 Frontend Development
+- 🌐 Modern Web Technologies
+- 🚀 Currently exploring PHP
+- ✦ Interested in 3D web experiences
 
-## ✦ FEATURED PROJECTS
+</td>
+<td width="42%" align="center" valign="middle">
 
-### 01 — CAFE AROMA
-A modern café website concept with an elegant visual identity.
+<img src="https://capsule-render.vercel.app/api?type=rounded&height=190&color=0:0B1533,50:174EA6,100:56CCF2&text=CREATE&fontSize=35&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-### 02 — PERSONAL PORTFOLIO
-A personal space to showcase my skills and creative work.
+**DESIGN × CODE × IMAGINATION**
 
-### 03 — HOMVERSE
-A futuristic real-estate and interior exploration concept.  
-**Status:** In Progress
+</td>
+</tr>
+</table>
 
-## ✦ CURRENTLY EXPLORING
+## ◈ TECHNOLOGY UNIVERSE
 
-- Modern Frontend Development
-- 3D Web Experiences
-- Interactive UI Design
-- PHP & Web Development
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,react,vscode,git,github&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/HTML5-0B1533?style=for-the-badge&logo=html5&logoColor=E34F26"/>
+<img src="https://img.shields.io/badge/CSS3-0B1533?style=for-the-badge&logo=css3&logoColor=1572B6"/>
+<img src="https://img.shields.io/badge/JavaScript-0B1533?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/PHP%20Learning-0B1533?style=for-the-badge&logo=php&logoColor=777BB4"/>
+
+</div>
+
+---
+
+## ◈ SELECTED DIGITAL WORK
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / CAFE AROMA
+
+A premium café website concept focused on elegant presentation, food visuals and responsive design.
+
+**STACK:** HTML · CSS · JavaScript
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / PERSONAL PORTFOLIO
+
+A personal digital space designed to present my skills, projects and developer identity.
+
+**STACK:** HTML · CSS · JavaScript
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### 03 / HOMVERSE — IN PROGRESS
+
+A futuristic real-estate and interior exploration concept combining architecture, spatial design and immersive web experiences.
+
+**STACK:** Frontend · 3D Web Concepts
+
+</td>
+</tr>
+</table>
+
+## ◈ GITHUB ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=manoshxkh-jpg&show_icons=true&hide_border=true&bg_color=050B1F&title_color=56CCF2&icon_color=246BCE&text_color=FFFFFF" width="95%"/>
+
+<img src="https://streak-stats.demolab.com?user=manoshxkh-jpg&hide_border=true&background=050B1F&ring=56CCF2&fire=246BCE&currStreakLabel=56CCF2&sideLabels=FFFFFF&dates=9AAAC5" width="95%"/>
+
+</div>
 
 ---
 
 <div align="center">
 
-### LET'S CONNECT
+### ◈ BEYOND THE ORDINARY
 
-**Eman Fatima | Computer Science Student**
+*Curiosity creates. Creativity transforms. Code brings ideas to life.*
 
-📍 Sahiwal, Pakistan
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:8AD8FF,50:246BCE,100:050B1F&section=footer" width="100%"/>
 
 </div>
-
